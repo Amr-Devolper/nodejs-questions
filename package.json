@@ -1,0 +1,13 @@
+{
+  "name": "assignment-2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "Amr Mohamed Hussein- C48 Sat&Tues 7-10Pm (Node) Offline - Assignment 2 node.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
